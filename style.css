@@ -88,26 +88,6 @@ ul{ margin:0 0 1rem 1.2rem; }
   max-width: 400px;
 }
 
-/* unvisited link */
-a:link {
-  color: red; text-decoration: none;
-}
-
-/* visited link */
-a:visited {
-  color: green;
-}
-
-/* mouse over link */
-a:hover {
-  color: hotpink;
-}
-
-/* selected link */
-a:active {
-  color: blue;
-}
-
 .footer{
   text-align:center;
   padding:1rem;
